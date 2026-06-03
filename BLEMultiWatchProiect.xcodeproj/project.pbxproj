@@ -6,14 +6,55 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5526A91E2FCB1EFA008AB3A7 /* BLEUUID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5526A91B2FC9823F008AB3A7 /* BLEUUID.swift */; };
+		5526A91F2FCB1EFA008AB3A7 /* BLEUUID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5526A91B2FC9823F008AB3A7 /* BLEUUID.swift */; };
+		552807332FCEDBBA00246D7D /* readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 552807322FCEDBBA00246D7D /* readme.md */; };
+		552807342FCEDBBA00246D7D /* readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 552807322FCEDBBA00246D7D /* readme.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5526A8E02FC83533008AB3A7 /* BLEMultiWatchProiect.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BLEMultiWatchProiect.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5526A8F52FC8354B008AB3A7 /* WatchCentral Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchCentral Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5526A91B2FC9823F008AB3A7 /* BLEUUID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEUUID.swift; sourceTree = "<group>"; };
+		552807322FCEDBBA00246D7D /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5526A91D2FCB1E02008AB3A7 /* Exceptions for "BLEMultiWatchProiect" folder in "BLEMultiWatchProiect" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5526A8DF2FC83533008AB3A7 /* BLEMultiWatchProiect */;
+		};
+		5526A92D2FCC12F3008AB3A7 /* Exceptions for "BLEMultiWatchProiect" folder in "WatchCentral Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				iPhoneViewModel.swift,
+			);
+			target = 5526A8F42FC8354B008AB3A7 /* WatchCentral Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		5526A8E22FC83533008AB3A7 /* BLEMultiWatchProiect */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5526A91D2FCB1E02008AB3A7 /* Exceptions for "BLEMultiWatchProiect" folder in "BLEMultiWatchProiect" target */,
+				5526A92D2FCC12F3008AB3A7 /* Exceptions for "BLEMultiWatchProiect" folder in "WatchCentral Watch App" target */,
+			);
 			path = BLEMultiWatchProiect;
+			sourceTree = "<group>";
+		};
+		5526A8F92FC8354B008AB3A7 /* WatchCentral Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WatchCentral Watch App";
+			sourceTree = "<group>";
+		};
+		5528059C2FCEA79200246D7D /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +67,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5526A8F22FC8354B008AB3A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		5526A8D72FC83533008AB3A7 = {
 			isa = PBXGroup;
 			children = (
+				552807322FCEDBBA00246D7D /* readme.md */,
+				5526A91B2FC9823F008AB3A7 /* BLEUUID.swift */,
+				5528059C2FCEA79200246D7D /* Shared */,
 				5526A8E22FC83533008AB3A7 /* BLEMultiWatchProiect */,
+				5526A8F92FC8354B008AB3A7 /* WatchCentral Watch App */,
 				5526A8E12FC83533008AB3A7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +93,7 @@
 			isa = PBXGroup;
 			children = (
 				5526A8E02FC83533008AB3A7 /* BLEMultiWatchProiect.app */,
+				5526A8F52FC8354B008AB3A7 /* WatchCentral Watch App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -62,12 +115,36 @@
 			);
 			fileSystemSynchronizedGroups = (
 				5526A8E22FC83533008AB3A7 /* BLEMultiWatchProiect */,
+				5528059C2FCEA79200246D7D /* Shared */,
 			);
 			name = BLEMultiWatchProiect;
 			packageProductDependencies = (
 			);
 			productName = BLEMultiWatchProiect;
 			productReference = 5526A8E02FC83533008AB3A7 /* BLEMultiWatchProiect.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5526A8F42FC8354B008AB3A7 /* WatchCentral Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5526A9002FC8354C008AB3A7 /* Build configuration list for PBXNativeTarget "WatchCentral Watch App" */;
+			buildPhases = (
+				5526A8F12FC8354B008AB3A7 /* Sources */,
+				5526A8F22FC8354B008AB3A7 /* Frameworks */,
+				5526A8F32FC8354B008AB3A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5526A8F92FC8354B008AB3A7 /* WatchCentral Watch App */,
+				5528059C2FCEA79200246D7D /* Shared */,
+			);
+			name = "WatchCentral Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WatchCentral Watch App";
+			productReference = 5526A8F52FC8354B008AB3A7 /* WatchCentral Watch App.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -81,6 +158,9 @@
 				LastUpgradeCheck = 2640;
 				TargetAttributes = {
 					5526A8DF2FC83533008AB3A7 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					5526A8F42FC8354B008AB3A7 = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
 				};
@@ -100,6 +180,7 @@
 			projectRoot = "";
 			targets = (
 				5526A8DF2FC83533008AB3A7 /* BLEMultiWatchProiect */,
+				5526A8F42FC8354B008AB3A7 /* WatchCentral Watch App */,
 			);
 		};
 /* End PBXProject section */
@@ -109,6 +190,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				552807332FCEDBBA00246D7D /* readme.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5526A8F32FC8354B008AB3A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				552807342FCEDBBA00246D7D /* readme.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +209,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5526A91E2FCB1EFA008AB3A7 /* BLEUUID.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5526A8F12FC8354B008AB3A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5526A91F2FCB1EFA008AB3A7 /* BLEUUID.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,11 +355,17 @@
 				DEVELOPMENT_TEAM = CKPNMTR7K5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BLEMultiWatchProiect/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "이 앱은 주변 BLE 기기와 통신하기 위해 Bluetooth를 사용합니다.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "이 앱은 주변 BLE 기기와 통신하기 위해 Bluetooth를 사용합니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +393,17 @@
 				DEVELOPMENT_TEAM = CKPNMTR7K5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BLEMultiWatchProiect/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "이 앱은 주변 BLE 기기와 통신하기 위해 Bluetooth를 사용합니다.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "이 앱은 주변 BLE 기기와 통신하기 위해 Bluetooth를 사용합니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -307,6 +418,76 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5526A9012FC8354C008AB3A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CKPNMTR7K5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WatchCentral-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = WatchCentral;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "이 앱은 주변 BLE 기기와 통신하기 위해 Bluetooth를 사용합니다.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = jeegarden.BLEMultiWatchTest;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jeegarden.BLEMultiWatchTest.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		5526A9022FC8354C008AB3A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CKPNMTR7K5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WatchCentral-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = WatchCentral;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "이 앱은 주변 BLE 기기와 통신하기 위해 Bluetooth를 사용합니다.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = jeegarden.BLEMultiWatchTest;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jeegarden.BLEMultiWatchTest.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
 		};
@@ -327,6 +508,15 @@
 			buildConfigurations = (
 				5526A8EC2FC83534008AB3A7 /* Debug */,
 				5526A8ED2FC83534008AB3A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5526A9002FC8354C008AB3A7 /* Build configuration list for PBXNativeTarget "WatchCentral Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5526A9012FC8354C008AB3A7 /* Debug */,
+				5526A9022FC8354C008AB3A7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
